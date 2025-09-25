@@ -1,0 +1,151 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Social Hippox | Your Partner Online succeess </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <div class="navbar ">
+        <!-- Logo -->
+        <div class="logo"><img src="logo.jpg" alt="logo"></div>
+
+        <!-- Hamburger Icon -->
+        <div class="hamburger" onclick="toggleMenu()">
+            <div class="line-1"></div>
+            <div class="line-2"></div>
+            <div class="line-3"></div>
+        </div>
+
+
+        <!-- Mobile Menu (hidden by default) -->
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="https://socialhippos.com/about" target="_blank">About</a>
+            <a href="https://socialhippos.com/work" target="_blank">WORK</a>
+            <a href="https://socialhippos.com/what-we-do" target="_blank">WHAT WE DO</a>
+            <a href="https://socialhippos.com/scanwix" target="_blank">SCANWIXTH</a>
+            <a href="https://socialhippos.com/blog" target="_blank">BLOG</a>
+            <a href="https://socialhippos.com/contact" target="_blank">Contact</a>
+        </div>
+    </div>
+
+    <div class="sector">
+        <div class="nav-overlay"></div>
+        <div class="container hero">
+            <img class="overlay-img" src="bg.png" alt="bg image">
+
+            <div class="left">
+                <h1 class="secondary-heading">
+                    <span>HIRE A <span class="red">SOCIAL MEDIA</span> TEAM</span>
+                </h1>
+                <div class="parts">
+                    <div class="part">
+                        <img src="1.svg" alt=" 1"><span class="text">Our experts will
+                            connect with you to initiate the conversation.</span>
+                    </div>
+                    <div class="part">
+                        <img src="2.svg" alt=" 2"><span class="-text">We will do a complete
+                            social media audit and send you a bespoke proposal for growth.</span>
+                    </div>
+                    <div class="part "><img src="3.svg" alt=" 3"><span class="text">We will
+                            continuously work with you to make sure you get the desired results.</span></div>
+                </div>
+            </div>
+            <div class="right">
+                <form action="backend.php">
+                    <div class="input">
+                        <label for="name">Name*:</label>
+                        <input class="input1" type="text" id="name" name="myname">
+                    </div>
+                    <br>
+                    <div class="input">
+                        <label for="Business">Business Name*:</label>
+                        <input class="input1" type="text" id="Business" name="mybusinesses">
+                    </div>
+                    <br>
+                    <div class="input">
+                        <label for="email">Email*:</label>
+                        <input class="input1" type="text" id="email" name="myEmail">
+                    </div>
+                    <br>
+                    <div class="input">
+                        <label for="Phone">Phone*:</label>
+                        <input class="input1" type="text" id="Phone" name="myphone">
+                    </div>
+                    <br>
+                    <div class="input1">
+                        <label for="Message">Message*:</label>
+                        <input class="input1" type="text" id="Message" name="mymessage">
+                    </div>
+                    <br>
+                    <input class="submit" type="submit" value="Get in Touch">
+
+                </form>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="container center">
+        <div class="item-center">
+            <h1>DESIGN</h1><span>31K+</span>
+        </div>
+        <div class="item-center">
+            <h1>CUSTOMERS</h1><span>100+</span>
+        </div>
+        <div class="item-center">
+            <h1>LOCATIONS</h1><span>3</span>
+        </div>
+        <div class="item-center">
+            <h1>YEAR FORMED</h1><span>2020</span>
+        </div>
+    </div>
+    <div class="container part-1">
+        <div class="left1"><img src="01.png" alt="">
+        </div>
+        <div class="right1">
+            <h1 class="part-heading"> HIRING A <span class="reding">SOCIAL MEDIA</span> MANAGER SHOULD BE <span
+                    class="reding">SIMPLE</span></h1>
+            <p class="text">Agencies are expensive and finding quality freelancers takes alot of time and effort
+                at Social Hippos we make these processes stress free and easy.</p>
+        </div>
+    </div>
+
+    <div class="container part-2">
+        <div class="left2"><span>WHAT'S A BETTER SOLUTION</span>
+            <div>
+                <h1 class="part-heading">HIRE A VIRTUAL T&#xFEFF;EAM</h1>
+                <p class="text">Social Hippos provides you with vetted designers, marketing strategists and
+                    social media managers for a flat monthly fee. No hiring, no contracts, no stress.</p>
+            </div>
+            <div>
+                <h1 class="part-heading">FIXED COST</h1>
+                <p class="text">Social Hippos provides you with vetted designers, marketing strategists and
+                    social media managers for a flat monthly fee. No hiring, no contracts, no stress.</p>
+            </div>
+            <div>
+                <h1 class="part-heading">ANALYTICS AND REPORTING</h1>
+                <p class="text">We provide detailed analytics and reports, giving you valuable insights into
+                    your social media performance. Our data-driven approach allows us to make informed decisions and
+                    continually improve your social media presence.</p>
+            </div>
+        </div>
+        <div class="right2">
+            <img src="02.png" alt="Social Hippos">
+        </div>
+    </div>
+
+   
+    <script>
+        // Toggle mobile menu
+        function toggleMenu() {
+            const mobileMenu = document.getElementById('mobileMenu');
+            mobileMenu.classList.toggle('active');
+        }
+    </script>
+</body>
+
+</html>
